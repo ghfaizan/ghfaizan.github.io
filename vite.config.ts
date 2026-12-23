@@ -17,7 +17,7 @@ export default defineConfig({
         name: "Muhammad Faizan",
         short_name: "M. Faizan",
         description:
-          "ML engineer and Data Science student building pipelines, models, and applied AI systems.",
+          "Werkstudent in Digital Transformation & AI at HAKOS and M.Eng student at Hochschule Harz.",
         theme_color: "#2563eb",
         start_url: "/",
         display: "standalone",

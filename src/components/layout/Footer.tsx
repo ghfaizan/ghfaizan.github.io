@@ -14,7 +14,7 @@ export default function Footer() {
               Muhammad Faizan
             </h2>
             <p className="text-gray-600 text-lmd leading-relaxed">
-              M.Eng student at Hochschule Harz working with LLMs, Agentic AI, RAG, Automation & MCP.
+              Werkstudent in Digital Transformation & AI at HAKOS and M.Eng student at Hochschule Harz.
             </p>
             <div className="flex items-center gap-2 text-gray-500">
               <MapPin size={16} />
