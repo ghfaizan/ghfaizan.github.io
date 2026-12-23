@@ -7,9 +7,9 @@ export const about: About = {
   degree: "M.Eng Technology & Innovation Management",
   instituteName: "Hochschule Harz – University of Applied Sciences, Germany",
   email: "muhammadfaizzan@outlook.com",
-  p1: "I'm a Master's student in Technology and Innovation Management at Hochschule Harz, Germany, with coursework spanning machine learning, language modeling, big data, databases, information retrieval technology, and digital business modeling, backed by hands-on work across the full ML stack from data pipelines to deployed APIs.",
-  p2: "Before starting my Master's, I spent a year at TransPeshawar as a Graduate Trainee Engineer. I automated KPI reporting pipelines in Python that replaced manual Excel workflows and cut reporting time by 70%, and analysed ridership time series data using decomposition techniques to surface demand patterns for operational decisions.",
-  p3: "I build personal and academic projects continuously. My interests span transformer architectures, language modeling, and applied AI engineering, covering LLM agents, RAG systems, automation workflows, data pipelines, and MLOps. The work is on GitHub.",
+  p1: "I am a Werkstudent in Digital Transformation & AI at HAKOS, where I am building a centralized production system for order management, planning, shop floor data collection and live dashboards. I am also working on AI systems for manufacturing, including a shop floor copilot and locally run LLMs.",
+  p2: "Before HAKOS, I spent a year at TransPeshawar as a Graduate Trainee Engineer. I automated KPI reporting in Python, which replaced manual Excel work and cut reporting time by 70%, and I analyzed ridership data to support operational decisions.",
+  p3: "I have a background in industrial engineering and am now doing my M.Eng in Technology and Innovation Management at Hochschule Harz, Germany, with coursework in machine learning, language modeling, big data, databases, information retrieval and digital business modeling. My interests are in transformer architectures and applied AI engineering, including LLM agents, RAG systems, automation workflows, data pipelines and MLOps. The work is on GitHub.",
   location: "Wernigerode, Germany",
   researchAreas: [
     "Machine Learning",
