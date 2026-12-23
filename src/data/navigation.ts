@@ -1,4 +1,4 @@
-import type { CvData, MenuItem } from "@/types";
+import type { MenuItem } from "@/types";
 
 export const menuItems: MenuItem[] = [
   { title: "About", url: "about" },
@@ -10,8 +10,3 @@ export const menuItems: MenuItem[] = [
   { title: "Hackathons", url: "hackathons" },
   { title: "Publications", url: "publications" },
 ];
-
-export const cvData: CvData = {
-  title: "CV",
-  url: "/cv.pdf",
-};

@@ -7,8 +7,6 @@ export type About = {
   p1: string;
   p2?: string;
   p3?: string;
-  p4?: string;
-  shortBio: string;
   location: string;
   researchAreas: string[];
 };
@@ -45,7 +43,6 @@ export type Project = {
   title: string;
   tech: string[];
   description: string;
-  year: string;
   githubLink?: string;
 };
 
@@ -60,11 +57,6 @@ export type Education = {
 };
 
 export type MenuItem = {
-  title: string;
-  url: string;
-};
-
-export type CvData = {
   title: string;
   url: string;
 };

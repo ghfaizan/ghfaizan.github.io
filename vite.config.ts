@@ -36,9 +36,6 @@ export default defineConfig({
       },
     }),
   ],
-  define: {
-    "import.meta.env.BUILD_DATE": JSON.stringify(new Date().toISOString()),
-  },
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
