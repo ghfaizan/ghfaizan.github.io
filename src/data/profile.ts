@@ -72,6 +72,19 @@ export const education: Education[] = [
 
 export const experiences: Experience[] = [
   {
+    id: 3,
+    role: "Werkstudent – Digital Transformation & AI",
+    company: "HAKOS GmbH (Precision Tool & Component Manufacturer)",
+    location: "Remote",
+    period: "Sep 2026 – Present",
+    type: "Working Student",
+    bullets: [
+      "Building a centralized production system that covers order management, planning, shop floor data collection and live dashboards.",
+      "Synchronizing the system with the company ERP to automate production feedback and eliminate manual data handling.",
+      "Developing AI systems for manufacturing, including a shop floor copilot and locally run LLMs.",
+    ],
+  },
+  {
     id: 1,
     role: "Graduate Trainee Engineer – Operations",
     company: "TransPeshawar (Urban Mobility / BRT Network)",
