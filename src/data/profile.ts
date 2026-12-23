@@ -290,7 +290,7 @@ export const projects: Project[] = [
   },
   {
     id: 5,
-    title: "Insurance Fraud Detection",
+    title: "Credit Card Fraud Detection",
     tech: ["Python", "scikit-learn", "FastAPI", "SMOTE", "Docker"],
     description:
       "Fraud detection pipeline on 284,807 credit card transactions (0.17% fraud rate). Applied SMOTE on training data to fix class imbalance — 394 → 227k fraud cases. Trained Decision Tree (recall 0.83, AUC 0.88) and SVM (AUC 0.94); chose Decision Tree for higher recall. Predictions served via FastAPI with separate endpoints per model.",
